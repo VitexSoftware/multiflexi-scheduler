@@ -1,3 +1,10 @@
+multiflexi-scheduler (2.2.5) stable; urgency=medium
+
+  * Keep the cron cadence when a RunTemplate startup delay is not
+    shorter than the cron period (ticks were silently skipped).
+
+ -- Vitex <info@vitexsoftware.cz>  Mon, 14 Dec 2026 09:59:45 +0100
+
 multiflexi-scheduler (2.2.4) stable; urgency=low
 
   [ vitex ]
